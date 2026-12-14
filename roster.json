@@ -1,0 +1,35 @@
+{
+  "factory": "contract-first-factory",
+  "event": "dark-factory-hackathon-2026-12",
+  "notes": "Seat handles and mandate files must match. Edit models/harnesses to what you actually run in BAND Desktop before kickoff.",
+  "seats": [
+    {
+      "handle": "@planner",
+      "mandate": "mandates/planner.md",
+      "harness": "Claude Code",
+      "model": "anthropic/claude-sonnet",
+      "owns": "contract, stage plan, contract decisions"
+    },
+    {
+      "handle": "@builder",
+      "mandate": "mandates/builder.md",
+      "harness": "Claude Code",
+      "model": "anthropic/claude-sonnet",
+      "owns": "implementation, build instructions, automated tests"
+    },
+    {
+      "handle": "@critic",
+      "mandate": "mandates/critic.md",
+      "harness": "Claude Code",
+      "model": "anthropic/claude-opus",
+      "owns": "independent verification, findings, verdicts"
+    },
+    {
+      "handle": "@fixer",
+      "mandate": "mandates/fixer.md",
+      "harness": "Claude Code",
+      "model": "anthropic/claude-haiku",
+      "owns": "closing findings, regression re-checks"
+    }
+  ]
+}

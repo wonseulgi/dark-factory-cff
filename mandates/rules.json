@@ -1,0 +1,50 @@
+{
+  "comment": "Rules used by `python -m harness lint`. They encode the event rule that a seat mandate must describe HOW a seat works and must not name anything specific to the task of this edition.",
+  "required_markers": [
+    "## owns",
+    "## hands off",
+    "## rejects",
+    "## evidence",
+    "- seat:",
+    "- harness:",
+    "- model:"
+  ],
+  "forbidden_terms": [
+    "booking",
+    "reservation",
+    "wallet",
+    "payment",
+    "transfer",
+    "refund",
+    "invoice",
+    "cart",
+    "checkout",
+    "table",
+    "endpoint",
+    "payload",
+    "schema.org",
+    "example.com",
+    "status code",
+    "http 4",
+    "http 5",
+    "api key"
+  ],
+  "forbidden_patterns": [
+    {
+      "pattern": "(?<![\\w/])/(?:[a-z0-9_-]+/)*[a-z0-9_-]+",
+      "why": "a URL or route path"
+    },
+    {
+      "pattern": "\\b(?:GET|POST|PUT|PATCH|DELETE|HEAD)\\b",
+      "why": "an HTTP method"
+    },
+    {
+      "pattern": "\\b[45]\\d\\d\\b",
+      "why": "an HTTP status code"
+    },
+    {
+      "pattern": "`[a-z]+_[a-z_]+`",
+      "why": "a code identifier that is probably a field or route name"
+    }
+  ]
+}
