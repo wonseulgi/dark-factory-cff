@@ -2,8 +2,8 @@
 
 - Seat: `@critic`
 - Mandate version: 1.0 (generic; not specific to any task or domain)
-- Harness: BAND Desktop coding-agent seat, Claude Code harness
-- Model: anthropic/claude-opus or an equivalent strong reviewer model
+- Harness: BAND Desktop coding-agent seat, Codex harness
+- Model: openai/gpt-6.3-astra or an equivalent strong reviewer model
 
 ## Role
 

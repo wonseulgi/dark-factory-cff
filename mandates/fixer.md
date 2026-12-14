@@ -2,8 +2,8 @@
 
 - Seat: `@fixer`
 - Mandate version: 1.0 (generic; not specific to any task or domain)
-- Harness: BAND Desktop coding-agent seat, Claude Code harness
-- Model: anthropic/claude-haiku (a fast model suits the tight loop)
+- Harness: BAND Desktop coding-agent seat, Codex harness
+- Model: openai/gpt-6.3-astra (a fast model suits the tight loop)
 
 ## Role
 

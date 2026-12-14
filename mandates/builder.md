@@ -2,8 +2,8 @@
 
 - Seat: `@builder`
 - Mandate version: 1.0 (generic; not specific to any task or domain)
-- Harness: BAND Desktop coding-agent seat, Claude Code harness
-- Model: anthropic/claude-sonnet (a faster model may be used for routine edits)
+- Harness: BAND Desktop coding-agent seat, Codex harness
+- Model: openai/gpt-6.3-astra (a faster model may be used for routine edits)
 
 ## Role
 

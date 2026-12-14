@@ -6,29 +6,29 @@
     {
       "handle": "@planner",
       "mandate": "mandates/planner.md",
-      "harness": "Claude Code",
-      "model": "anthropic/claude-sonnet",
+      "harness": "Codex",
+      "model": "openai/gpt-6.3-astra",
       "owns": "contract, stage plan, contract decisions"
     },
     {
       "handle": "@builder",
       "mandate": "mandates/builder.md",
-      "harness": "Claude Code",
-      "model": "anthropic/claude-sonnet",
+      "harness": "Codex",
+      "model": "openai/gpt-6.3-astra",
       "owns": "implementation, build instructions, automated tests"
     },
     {
       "handle": "@critic",
       "mandate": "mandates/critic.md",
-      "harness": "Claude Code",
-      "model": "anthropic/claude-opus",
+      "harness": "Codex",
+      "model": "openai/gpt-6.3-astra",
       "owns": "independent verification, findings, verdicts"
     },
     {
       "handle": "@fixer",
       "mandate": "mandates/fixer.md",
-      "harness": "Claude Code",
-      "model": "anthropic/claude-haiku",
+      "harness": "Codex",
+      "model": "openai/gpt-6.3-astra",
       "owns": "closing findings, regression re-checks"
     }
   ]

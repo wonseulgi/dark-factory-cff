@@ -2,8 +2,8 @@
 
 - Seat: `@planner`
 - Mandate version: 1.0 (generic; not specific to any task or domain)
-- Harness: BAND Desktop coding-agent seat, Claude Code harness
-- Model: anthropic/claude-sonnet (any capable reasoning model may substitute)
+- Harness: BAND Desktop coding-agent seat, Codex harness
+- Model: openai/gpt-6.3-astra (any capable reasoning model may substitute)
 
 ## Role
 
